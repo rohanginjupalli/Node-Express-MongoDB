@@ -1,0 +1,64 @@
+GET http://localhost:8000/user-api/users
+
+###
+GET http://localhost:8000/user-api/users/2
+
+###
+
+POST http://localhost:8000/user-api/users
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Vivek",
+    "salary": 32000
+}
+
+###
+
+PUT http://localhost:8000/user-api/users/2
+Content-Type: application/json
+
+{
+    "id":2,
+    "name":"Rohan Venkat",
+    "salary":10000
+}
+
+###
+DELETE http://localhost:8000/user-api/users/2
+
+# the below routes are for the prodcuts
+
+
+###
+
+GET http://localhost:8000/product-api/products
+
+###
+GET http://localhost:8000/product-api/products/2
+
+###
+
+POST http://localhost:8000/product-api/products
+Content-Type: application/json
+
+{ 
+    "id": 3, 
+    "name": "Wonderboom",
+    "price": 40000 
+}
+
+###
+
+PUT http://localhost:8000/product-api/products/2
+Content-Type: application/json
+
+{
+    "id":2,
+    "name":"earphone",
+    "price":10000
+}
+
+###
+DELETE http://localhost:8000/product-api/products/3
